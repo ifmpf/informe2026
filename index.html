@@ -208,22 +208,9 @@
         print-color-adjust: exact !important;
       }
 
-      #presentacion .presentacion-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: block !important;
-        z-index: 0 !important;
-      }
+      
 
-      #presentacion .presentacion-bg-wrap img {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-6 {
         position: relative !important;
@@ -233,22 +220,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-6 .punto6-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: block !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-6 .punto6-bg-wrap img {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-6-3 {
         position: relative !important;
@@ -258,22 +232,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-6-3 .punto63-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: block !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-6-3 .punto63-bg-wrap img {
-        width: 100% !important;
-        height: 100% !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-7-1 {
         position: relative !important;
@@ -283,24 +244,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-7-1 .punto71-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: flex !important;
-        flex-direction: column !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-7-1 .punto71-bg-wrap img {
-        width: 100% !important;
-        flex: 1 1 0% !important;
-        min-height: 0 !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-7-2 {
         position: relative !important;
@@ -310,24 +256,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-7-2 .punto72-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: flex !important;
-        flex-direction: column !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-7-2 .punto72-bg-wrap img {
-        width: 100% !important;
-        flex: 1 1 0% !important;
-        min-height: 0 !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-7-3 {
         position: relative !important;
@@ -337,24 +268,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-7-3 .punto73-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: flex !important;
-        flex-direction: column !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-7-3 .punto73-bg-wrap img {
-        width: 100% !important;
-        flex: 1 1 0% !important;
-        min-height: 0 !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-7-4 {
         position: relative !important;
@@ -364,24 +280,9 @@
         print-color-adjust: exact !important;
       }
 
-      #punto-7-4 .punto74-bg-wrap {
-        position: absolute !important;
-        inset: 0 !important;
-        display: flex !important;
-        flex-direction: column !important;
-        z-index: 0 !important;
-      }
+      
 
-      #punto-7-4 .punto74-bg-wrap img {
-        width: 100% !important;
-        flex: 1 1 0% !important;
-        min-height: 0 !important;
-        object-fit: cover !important;
-        opacity: 0.28 !important;
-        filter: grayscale(100%) !important;
-        -webkit-print-color-adjust: exact !important;
-        print-color-adjust: exact !important;
-      }
+      
 
       #punto-7-1, #punto-7-2, #punto-7-3, #punto-7-4 {
         margin-left: -14mm !important;
@@ -399,6 +300,36 @@
         hyphens: auto !important;
         -webkit-hyphens: auto !important;
       }
+    
+      /* Ocultar definitivamente las fotos de fondo en escala de grises al imprimir/guardar PDF */
+      #presentacion .presentacion-bg-wrap,
+      #punto-6 .punto6-bg-wrap,
+      #punto-6-3 .punto63-bg-wrap,
+      #punto-7-1 .punto71-bg-wrap,
+      #punto-7-2 .punto72-bg-wrap,
+      #punto-7-3 .punto73-bg-wrap,
+      #punto-7-4 .punto74-bg-wrap,
+      .presentacion-bg-wrap,
+      .punto6-bg-wrap,
+      .punto63-bg-wrap,
+      .punto71-bg-wrap,
+      .punto72-bg-wrap,
+      .punto73-bg-wrap,
+      .punto74-bg-wrap {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+      }
+      #presentacion .presentacion-bg-wrap img,
+      #punto-6 .punto6-bg-wrap img,
+      #punto-6-3 .punto63-bg-wrap img,
+      #punto-7-1 .punto71-bg-wrap img,
+      #punto-7-2 .punto72-bg-wrap img,
+      #punto-7-3 .punto73-bg-wrap img,
+      #punto-7-4 .punto74-bg-wrap img {
+        display: none !important;
+      }
+
     }
   </style>
 </head>
