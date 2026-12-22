@@ -130,6 +130,18 @@
         display: none !important;
       }
 
+      /* Sin fotos de fondo en escala de grises al generar el PDF */
+      .presentacion-bg-wrap,
+      .punto6-bg-wrap,
+      .punto63-bg-wrap,
+      .punto71-bg-wrap,
+      .punto72-bg-wrap,
+      .punto73-bg-wrap,
+      .punto74-bg-wrap {
+        display: none !important;
+      }
+
+
       .editorial-page {
         max-width: 100% !important;
         width: 100% !important;
@@ -413,16 +425,12 @@
           <a href="#punto-7" class="hover:text-accentblue transition-colors">Actividades</a>
         </nav>
 
-        <a
-          href="informe2026.pdf"
-          download="Informe-Ejecutivo-Anual-2026-IFMPF.pdf"
-          class="inline-flex items-center gap-2 bg-accentblue hover:bg-blue-400 text-navy text-xs sm:text-sm font-bold px-4 py-2 rounded-lg shadow transition-colors cursor-pointer"
-        >
+        <button type="button" onclick="window.print()" title="Guardar o imprimir como PDF" class="inline-flex items-center gap-2 bg-accentblue hover:bg-blue-400 text-navy text-xs sm:text-sm font-bold px-4 py-2 rounded-lg shadow transition-colors cursor-pointer">
           <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
           </svg>
           <span>Descargar PDF</span>
-        </a>
+        </button>
       </div>
     </div>
   </header>
